@@ -1,3 +1,5 @@
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/sentiment-analysis-comparison/blob/main/sentiment_analysis_comparison.ipynb)
+
 # Sentiment Analysis Comparison: Naive Bayes vs LSTM vs BERT
 
 This repository contains the code and experiments for the paper:
